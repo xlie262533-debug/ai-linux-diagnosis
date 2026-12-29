@@ -56,7 +56,7 @@ AI 仅提供辅助分析和排查建议，不会自动执行修复操作。
 
 ## 二、工作流程
 
-~~~mermaid
+```mermaid
 flowchart TD
     A[运行 collect.sh] --> B[系统信息采集]
     A --> C[系统日志采集]
@@ -70,7 +70,7 @@ flowchart TD
     H --> I[生成 Markdown 诊断报告]
     I --> J[执行报告结构校验]
     J --> K[输出校验结果]
-~~~
+```
 
 主要程序职责：
 
@@ -108,8 +108,8 @@ ai-linux-diagnosis/
 ├── reports/
 ├── collect.sh
 ├── requirements.txt
-├── .env
-├── .env.example
+├── .env                 # 本地配置文件，不提交
+├── .env.example         # 环境变量配置模板
 ├── .gitignore
 └── README.md
 ~~~
@@ -131,7 +131,7 @@ ai-linux-diagnosis/
 ### 1. 获取项目
 
 ~~~bash
-git clone <你的 GitHub 仓库地址>
+git clone git@github.com:xlie262533-debug/ai-linux-diagnosis.git
 cd ai-linux-diagnosis
 ~~~
 
